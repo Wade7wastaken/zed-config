@@ -7,6 +7,16 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "codex-acp": {
+      "default_config_options": {
+        "reasoning_effort": "xhigh",
+        "collaboration_mode": "plan",
+        "mode": "workspace-write"
+      },
+      "type": "registry"
+    }
+  },
   "cli_default_open_behavior": "existing_window",
   "tab_size": 4,
   "code_actions_on_format": {
@@ -99,7 +109,7 @@
       "milliseconds": 300
     }
   },
-  "buffer_font_fallbacks": ["Consolas", "Courier New"],
+  "buffer_font_fallbacks": [".ZedMono"],
   "buffer_font_family": "Cascadia Code",
   "file_types": {},
   "show_whitespaces": "all",
@@ -111,8 +121,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -120,8 +130,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -129,8 +139,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -138,8 +148,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -147,8 +157,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -156,8 +166,8 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
     },
@@ -165,10 +175,16 @@
       "tab_size": 2,
       "formatter": {
         "external": {
-          "command": "prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"]
+          "command": "bunx",
+          "arguments": ["prettier", "--stdin-filepath", "{buffer_path}"]
         }
       }
+    },
+    "Python": {
+      "language_servers": [
+        "ty",
+        "ruff",
+      ]
     }
   },
   "lsp": {
@@ -181,7 +197,15 @@
     },
     "vtsls": {
       "settings": {
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
         "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          },
           "tsserver": {
             "experimental": {
               "enableProjectDiagnostics": true
