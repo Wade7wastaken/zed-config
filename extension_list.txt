@@ -1,9 +1,12 @@
-HTML
-Git Firefly
-TOML
-SQL
-VSCode Dark Modern
-Emmet
-Prisma
-VSCode Icons
 Codebook Spell Checker
+Depsy
+Emmet
+Git Firefly
+GLSL
+HTML
+Prisma
+SQL
+TOML
+VSCode Dark Modern
+VSCode Icons
+Wgsl
